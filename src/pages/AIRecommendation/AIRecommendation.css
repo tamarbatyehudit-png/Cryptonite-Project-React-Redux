@@ -1,0 +1,151 @@
+.ai-page {
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+.ai-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+}
+
+.ai-selector {
+    max-width: 560px;
+}
+
+.ai-coin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border: 1px solid var(--color-border);
+    margin-bottom: 1.5rem;
+}
+
+.ai-coin-option {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.85rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid var(--color-border);
+    transition: background 0.15s;
+}
+
+.ai-coin-option:last-child {
+    border-bottom: none;
+}
+
+.ai-coin-option:hover {
+    background: var(--color-surface);
+}
+
+.ai-coin-option.active {
+    background: var(--color-surface-raised);
+}
+
+.ai-coin-option input[type='radio'] {
+    accent-color: var(--color-accent);
+}
+
+.ai-coin-img {
+    width: 22px;
+    height: 22px;
+}
+
+.ai-coin-name {
+    flex: 1;
+    font-size: 0.82rem;
+    color: var(--color-text-primary);
+}
+
+.ai-coin-symbol {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    color: var(--color-text-muted);
+}
+
+.ai-btn {
+    font-family: var(--font);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 0.7rem 2rem;
+    background: transparent;
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.ai-btn:hover:not(:disabled) {
+    background: var(--color-accent);
+    color: var(--color-bg);
+}
+
+.ai-btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.ai-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+    border-color: var(--color-border);
+    color: var(--color-text-muted);
+}
+
+.ai-error {
+    font-size: 0.78rem;
+    color: var(--color-danger);
+    margin: 1.5rem 0;
+}
+
+.ai-result {
+    margin-top: 2.5rem;
+    max-width: 640px;
+    border: 1px solid var(--color-border);
+    padding: 2rem;
+}
+
+.verdict-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    padding: 0.4rem 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.verdict-badge.buy {
+    border: 1px solid var(--color-positive);
+    color: var(--color-positive);
+}
+
+.verdict-badge.sell {
+    border: 1px solid var(--color-danger);
+    color: var(--color-danger);
+}
+
+.verdict-coin {
+    font-size: 0.78rem;
+    color: var(--color-text-secondary);
+    margin: 0 0 1rem;
+}
+
+.verdict-coin strong {
+    color: var(--color-text-primary);
+    font-weight: 500;
+}
+
+.verdict-text {
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .ai-result {
+        padding: 1.2rem;
+    }
+}

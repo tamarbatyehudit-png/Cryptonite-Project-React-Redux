@@ -1,0 +1,136 @@
+.dialog-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dialog-box {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    width: min(480px, 90vw);
+    padding: 0;
+}
+
+.dialog-header {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.dialog-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    color: var(--color-accent);
+}
+
+.dialog-body {
+    padding: 1.2rem 1.5rem 1rem;
+    font-size: 0.82rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    margin: 0;
+}
+
+.dialog-body strong {
+    color: var(--color-text-primary);
+    font-weight: 500;
+}
+
+.dialog-coin-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 1.5rem;
+    max-height: 220px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.dialog-coin-item label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 0.5rem;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: border-color 0.15s;
+}
+
+.dialog-coin-item.selected label {
+    border-color: var(--color-border);
+    background: var(--color-surface-raised);
+}
+
+.dialog-coin-item input[type='radio'] {
+    accent-color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+.dialog-coin-img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.dialog-coin-name {
+    font-size: 0.8rem;
+    color: var(--color-text-primary);
+    flex: 1;
+}
+
+.dialog-coin-symbol {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    color: var(--color-text-muted);
+}
+
+.dialog-actions {
+    display: flex;
+    gap: 0;
+    padding: 1.2rem 1.5rem;
+    border-top: 1px solid var(--color-border);
+    margin-top: 1rem;
+    justify-content: flex-end;
+    gap: 0.8rem;
+}
+
+.dialog-btn {
+    font-family: var(--font);
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.4rem;
+    cursor: pointer;
+    border: 1px solid var(--color-border);
+    transition: all 0.2s;
+}
+
+.dialog-btn-cancel {
+    background: transparent;
+    color: var(--color-text-secondary);
+}
+
+.dialog-btn-cancel:hover {
+    color: var(--color-text-primary);
+    border-color: var(--color-text-secondary);
+}
+
+.dialog-btn-confirm {
+    background: var(--color-accent-dim);
+    color: var(--color-text-primary);
+    border-color: var(--color-accent);
+}
+
+.dialog-btn-confirm:hover:not(:disabled) {
+    background: var(--color-accent);
+    color: var(--color-bg);
+}
+
+.dialog-btn-confirm:disabled {
+    opacity: 0.4;
+    cursor: default;
+}

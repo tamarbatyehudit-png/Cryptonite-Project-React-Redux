@@ -1,0 +1,91 @@
+.live-page {
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+.page-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem 4rem;
+}
+
+.page-title-row {
+    display: flex;
+    align-items: baseline;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.page-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    color: var(--color-text-primary);
+    margin: 0;
+}
+
+.page-subtitle {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: var(--color-text-muted);
+}
+
+.empty-state {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.empty-state p {
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
+    letter-spacing: 0.06em;
+}
+
+.live-error {
+    font-size: 0.75rem;
+    color: var(--color-danger);
+    margin: 0 0 1rem;
+}
+
+.live-legend {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.live-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    color: var(--color-text-secondary);
+    border-left: 2px solid;
+    padding-left: 0.5rem;
+}
+
+.live-dot {
+    width: 6px;
+    height: 6px;
+    flex-shrink: 0;
+}
+
+.chart-wrapper {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    padding: 1.5rem 1rem;
+}
+
+@media (max-width: 600px) {
+    .page-inner {
+        padding: 2rem 1rem 3rem;
+    }
+
+    .page-title-row {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+}

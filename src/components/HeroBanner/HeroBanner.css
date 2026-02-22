@@ -1,0 +1,72 @@
+.hero-banner {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero-parallax-bg {
+    position: absolute;
+    top: -400px;
+    left: 0;
+    right: 0;
+    bottom: -400px;
+    /* High-contrast silver grid lines (3px thick) */
+    background-image:
+        repeating-linear-gradient(90deg,
+            transparent,
+            transparent 77px,
+            rgba(180, 200, 255, 0.2) 77px,
+            rgba(180, 200, 255, 0.2) 80px),
+        repeating-linear-gradient(0deg,
+            transparent,
+            transparent 77px,
+            rgba(180, 200, 255, 0.2) 77px,
+            rgba(180, 200, 255, 0.2) 80px);
+    background-color: #030303;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 0 2rem;
+}
+
+.hero-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.4em;
+    color: var(--color-text-muted);
+    margin: 0 0 1rem;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 200;
+    letter-spacing: 0.4em;
+    color: var(--color-text-primary);
+    margin: 0 0 0.8rem;
+    line-height: 1;
+}
+
+.hero-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    color: var(--color-text-secondary);
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.hero-divider {
+    width: 40px;
+    height: 1px;
+    background: var(--color-accent);
+    margin: 1.5rem auto 0;
+}
