@@ -11,7 +11,7 @@ A high-end cryptocurrency dashboard built with React, TypeScript, and Redux.
 - **Responsive**: Sleek "fancy bank" design that works on mobile and desktop.
 
 ## Links
-- **GitHub**: [Add your GitHub link here]
+- **GitHub**: [https://github.com/tamarbatyehudit-png/Cryptonite-Project-React-Redux](https://github.com/tamarbatyehudit-png/Cryptonite-Project-React-Redux)
 - **Live Demo**: [Add your Cloud deployment link here]
 
 ## Setup
